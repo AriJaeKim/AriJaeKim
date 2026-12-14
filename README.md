@@ -1,8 +1,8 @@
 # Ariel
 
-Systems & product engineer. Building **Fleet Watch** and **[playmusic.gg](https://playmusic.gg)** at **Styngr**.
+Systems & product engineer. Building **[Orbis](https://github.com/AriJaeKim/orbis)** and **[playmusic.gg](https://playmusic.gg)** at **Styngr**.
 
-- **Orbis** — Local AI agent control plane in Rust, Tauri v2, Python, and TypeScript. Quota/pacing guards, per-turn meters, headless daemon + MCPs, and multi-provider orchestration across desktop, mobile, and smart glasses.
+- **[Orbis](https://github.com/AriJaeKim/orbis)** (MIT) — Local-first AI agent control plane in Rust, Tauri v2, TypeScript, and Python. Live quota/pacing guards, headless daemon + MCPs, Tailscale mobile web UI, Android Bubbles companion, and multi-provider orchestration across Claude, Codex, Gemini, Colab, and local LLMs.
 - **Styngr / playmusic.gg** — Interactive music and AI game platforms for web, Discord Activities, Telegram, and Smart TV on Cloudflare Workers, KV, Hono, and Vite.
 - **Sidekick** — Real-time 3D companion experiments.
 
